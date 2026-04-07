@@ -1,0 +1,38 @@
+/* table.schedule {
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+
+table.schedule td,
+table.schedule th {
+    border: 1px solid black;
+}
+table.schedule tbody th {
+    text-align: center;
+    font-size: 0.8em;
+    vertical-align: top;
+    width: 10ch;
+}
+table.schedule td {
+    text-align: center;
+    color:black;
+} */
+
+/* Table td cell styles */
+.course-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin:0;
+}
+.instructor {
+    margin: 0;
+    font-style: italic;
+    font-size:0.8rem;
+}
+
+.room {
+    margin:0;
+    font-size:1rem;
+    font-variant: small-caps;
+}
+
